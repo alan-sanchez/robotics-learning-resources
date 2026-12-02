@@ -28,6 +28,7 @@ ROS On Web is an excellent free browser demonstration. Its public source-code li
 | Program several kinds of educational robots | [Open Roberta Lab](https://lab.open-roberta.org/) | NEPO visual blocks | Browser |
 | Explore robots, networking, and teamwork | [NetsBlox](https://editor.netsblox.org/) and RoboScape | Visual blocks | Browser |
 | Learn robot-arm math and Python | [UAIbot](https://uaibot.github.io/) | Python or JavaScript | Browser notebook or local code |
+| Plan a first tabletop pick-and-place project | [BotsTest](https://botstest.com/) [tabletop arm roadmap](https://botstest.com/roadmaps/learn/first-tabletop-arm/) | Simulator controls or educational-arm commands | Simulator or educational arm |
 | Solve ROS and computer-vision exercises | [JdeRobot Robotics Academy](https://jderobot.github.io/RoboticsAcademy/) | Python with ROS/Gazebo | Online environment or Docker |
 | Join a FIRST Tech Challenge team | [FTC documentation]([https://ftc-docs.firstinspires.org/](https://ftc-docs.firstinspires.org/en/latest/programming_resources/blocks/Blocks-Tutorial.html)) | Blocks or Java | FTC control system; Android Studio is optional for Blocks/OnBot Java |
 
